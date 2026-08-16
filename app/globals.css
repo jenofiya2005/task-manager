@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #eef1f6;
+  --surface: #ffffff;
+  --ink: #1b2430;
+  --muted: #6b7686;
+  --accent: #147d75;
+  --accent-soft: #d8efec;
+  --warn: #e4572e;
+  --border: #dfe3ea;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--ink);
+}
+
+.status-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+  border: 2px solid var(--accent);
+  flex-shrink: 0;
+}
+.status-dot.pending {
+  background: transparent;
+}
+.status-dot.in-progress {
+  background: var(--accent-soft);
+}
+.status-dot.completed {
+  background: var(--accent);
+}
